@@ -1,0 +1,36 @@
+{
+  "name": "task-tracker-openspec",
+  "version": "1.0.0",
+  "description": "Local CLI task tracker",
+  "main": "dist/cli.js",
+  "bin": {
+    "task-tracker": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "tsx src/cli.ts",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/serghd/task-tracker-openspec.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/serghd/task-tracker-openspec/issues"
+  },
+  "homepage": "https://github.com/serghd/task-tracker-openspec#readme",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
